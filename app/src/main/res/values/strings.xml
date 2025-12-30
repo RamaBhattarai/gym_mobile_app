@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Free Style Fitness</string>
+    <string name="welcome_message">Welcome back, %1$s!</string>
+    <string name="manage_workouts">Manage Workouts</string>
+    <string name="manage_workouts_desc">Create, edit, delete and mark workouts as completed</string>
+    <string name="create_routine">Create Workout Routine</string>
+    <string name="create_routine_desc">Build custom workout routines with exercises and equipment</string>
+    <string name="checklist_generator">Checklist Generator</string>
+    <string name="checklist_generator_desc">Generate equipment checklist for your workouts</string>
+    <string name="sms_delegation">SMS Delegation</string>
+    <string name="sms_delegation_desc">Send workouts and checklists via SMS</string>
+    <string name="logout">Logout</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="add_workout">Add Workout</string>
+    <string name="edit_workout">Edit Workout</string>
+    <string name="add_image">Add Image</string>
+    <string name="change_image">Change Image</string>
+    <string name="remove_image">Remove</string>
+    <string name="save_routine">Save Routine</string>
+    <string name="my_routines">My Routines</string>
+    <string name="exercises_count">%1$d Exercises</string>
+    <string name="equipment_count">%1$d Equipment</string>
+    <string name="no_description">No description</string>
+</resources>
